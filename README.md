@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ShrutikaDandale/Leetcode-Solution/tree/master/0009-palindrome-number) |
+| [3894-traffic-signal-color](https://github.com/ShrutikaDandale/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ShrutikaDandale/Leetcode-Solution/tree/master/0344-reverse-string) |
+| [3894-traffic-signal-color](https://github.com/ShrutikaDandale/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -55,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ShrutikaDandale/Leetcode-Solution/tree/master/0042-trapping-rain-water) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ShrutikaDandale/Leetcode-Solution/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
